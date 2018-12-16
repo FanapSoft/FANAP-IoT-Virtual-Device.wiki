@@ -1,8 +1,7 @@
-Virtual device has two main files:  **device.json** and **platform.json**. You have to set parameters in their JSON files.
-
+Virtual device has two input files:  **device.json** and **platform.json**. These two files are a template and You have to set your parameters there.
 ### DEVICE JSON
 
-This file includes specifications of a device. First you should create a device in [Fanap Enterprise IoT Core Platform](http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) or using our [open-source IoT core platform] (https://github.com/FanapSoft/FANAP-IoT-Core-Platform). Now you have all the parameters needed in the device.json file. 
+This file includes specifications of a device. First, you should create a device in [Fanap Enterprise IoT Core Platform](http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) or using our [open-source IoT core platform] (https://github.com/FanapSoft/FANAP-IoT-Core-Platform). Now you have all the parameters needed in the device.json file. 
 
 Example for device description:
 ```javascript
@@ -27,4 +26,16 @@ Example for device description:
 
 ###PLATFORM JSON
 
-This file identifies MQTT address and in other words shows the platform to us. It shows where is the device target.
+This file identifies MQTT address and in other words, shows the platform to us. It shows where is the device target.
+
+```javascript
+{
+  "mqtt" : {
+    "host":"localhost",
+    "port":1883,
+    "user":"",
+    "pass":""
+  }
+}
+```
+
