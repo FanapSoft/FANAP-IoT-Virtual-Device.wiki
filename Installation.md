@@ -10,7 +10,7 @@ There are two requirements to install Virtual Device:
 
 While installing Python on Windows, remember to Add Python to the Windows Path.
 
-After installing these requirements, go to the Virtual Device directory and start to run commands. 
+After installing the requirements, go to the Virtual Device directory and start to run commands. 
 You can use the following command to find out more about Virtual Device:
 
      `python run_vdev.py -h`
