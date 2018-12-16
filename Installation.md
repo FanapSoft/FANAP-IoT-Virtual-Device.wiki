@@ -1,4 +1,4 @@
-![help command](http://s8.picofile.com/file/8345928234/_h_command_vdev.PNG)Virtual Device is a cross-platform software, which means it works on multiple operating systems such as Windows, Linux,...
+Virtual Device is a cross-platform software, which means it works on multiple operating systems such as Windows, Linux,...
 
 There are two requirements to install Virtual Device:
 
@@ -15,5 +15,5 @@ You can use the following command to find out more about Virtual Device:
 
      `python run_vdev.py -h`
 
-[help command](http://s8.picofile.com/file/8345928234/_h_command_vdev.PNG)
+![help command](http://s8.picofile.com/file/8345928234/_h_command_vdev.PNG)
 
