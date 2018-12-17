@@ -1,4 +1,4 @@
-[Home](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Home)
+[Introduction](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Introduction)
 
 [Configuration and Usage](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Configuration-and-Usage)
 
