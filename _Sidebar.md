@@ -4,6 +4,6 @@
 
 [Operations](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Operations)
 
-* [Send Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Send-Data)
+* [Send Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Send-Data-to-Platform)
 
-* [Receive Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Receive-Data)
+* [Receive Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Receive-Data-to-Platform)
