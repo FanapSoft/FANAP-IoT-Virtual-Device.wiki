@@ -1,4 +1,4 @@
-Virtual Device is used in 2 modes:
+Virtual Device is used in 2 operational modes:
 
 
 **Tx Mode:** Virtual Device pushes device data to the platform.
