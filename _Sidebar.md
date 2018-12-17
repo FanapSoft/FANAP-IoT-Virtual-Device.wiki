@@ -1,7 +1,9 @@
-[Overview](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Overview)
+[Home](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Home)
 
-[Installation](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Installation)
+[Configuration and Usage](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Configuration-and-Usage)
 
-[How to Use](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/How-to-Use)
+[Operations](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Operations)
 
-[Send Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Send-Data-to-Platform)
+* [Send Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Send-Data)
+
+* [Receive Data to Platform](https://github.com/FanapSoft/FANAP-IoT-Virtual-Device/wiki/Receive-Data)
