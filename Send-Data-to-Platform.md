@@ -1,6 +1,8 @@
-There are three ways to transfer data to the platform:
+There are two ways to transfer data to the platform: via **command line** or **GUI**
 
-**1. Single transfer via command line:**
+## Command line
+
+  **1. Single data transfer**
 
 `python run_vdev.py NAME=VALUE NAME2=VALUE2`
 
@@ -15,9 +17,9 @@ consider the following format for each data type:
 
 Example:
 
-` ./run_dev string_field=\"value1\" number_field=-23.24 boolean_field=false enum_field=\"VALUE\"`
+`./run_dev string_field=\"value1\" number_field=-23.24 boolean_field=false enum_field=\"VALUE\"`
 
-**2. TX Mode**
+  **2. Periodic data transfer**
 
 For sending periodic data `-txmodule` can be used. In this mode a python script is provided for generating periodic data.
 
@@ -52,14 +54,16 @@ def gen_NAME3(dev_type_dic, user_data={}):
 - Return should be tuple `(data_dict, delay_time_sec)`
 
 
-3. GUI Mode
+## GUI 
 
-For sending data to the platform, gui mode can be used. Gui is enabled with `-gui` switch.
+Graphical User Interface(GUI) allows users to send data to the platform via graphical interface. This mode is enabled with `-gui` switch.
 
-    ./run_vdev -gui -d device.json -p platform.json
+`./run_vdev -gui -d device.json -p platform.json`
 
 ![GUI-Mode](http://s8.picofile.com/file/8345930492/gui_mode.PNG)
 
-By inserting your desired fields, the data will be sent to the platform:
- ![Sending data in gui mode](http://s8.picofile.com/file/8345931184/send_gui.PNG)
+As shown below, You can send a single attribute or all attributes together to the platform. 
+
+![Sending data in gui mode](http://s8.picofile.com/file/8345931184/send_gui.PNG)
+
 
