@@ -20,7 +20,7 @@ Virtual device has two input files:  **device.json** and **platform.json**. Afte
 
 #### DEVICE JSON
 
-This file includes specifications of a device. First, you should create a device in [Fanap Enterprise IoT Core Platform](http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) or using our [open-source IoT core platform] (https://github.com/FanapSoft/FANAP-IoT-Core-Platform). Now you have all the parameters needed in the device.json file. 
+This file includes specifications of a device. First, you should create a device in [Fanap Enterprise IoT Core Platform](http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) or using our [open-source IoT core platform](https://github.com/FanapSoft/FANAP-IoT-Core-Platform). Now you have all the parameters needed in the device.json file. 
 
 Example for device description:
 ```javascript
