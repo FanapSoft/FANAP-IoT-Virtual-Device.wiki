@@ -17,13 +17,13 @@ consider the following format for each data type:
 
 Example:
 
-`./run_dev string_field=\"value1\" number_field=-23.24 boolean_field=false enum_field=\"VALUE\"`
+`python run_vdev.py string_field=\"value1\" number_field=-23.24 boolean_field=false enum_field=\"VALUE\"`
 
   **2. Periodic data transfer**
 
 For sending periodic data `-txmodule` can be used. In this mode a python script is provided for generating periodic data.
 
-    ./run_dev -txmodule test_scenario.py
+    python run_vdev.py -txmodule test_scenario.py
 
 ```python
 # test_scenario.py
@@ -58,7 +58,7 @@ def gen_NAME3(dev_type_dic, user_data={}):
 
 Graphical User Interface(GUI) allows users to send data to the platform via graphical interface. This mode is enabled with `-gui` switch.
 
-`./run_vdev -gui -d device.json -p platform.json`
+`python run_vdev.py -gui -d device.json -p platform.json`
 
 ![GUI-Mode](http://s8.picofile.com/file/8345930492/gui_mode.PNG)
 
