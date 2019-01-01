@@ -1,7 +1,7 @@
 ## Subscribe Mode
 In subscribe mode, VDev listens to messages from the platform.
 
-`./run_vdev -d device.json -p platform.json`
+`python run_vdev.py -d device.json -p platform.json`
 
 ```console
 2018-10-01 19:10:00,923:vdev:INFO:Connect to localhost:1883
@@ -14,6 +14,6 @@ In subscribe mode, VDev listens to messages from the platform.
 
 For sending data to the platform, GUI mode can be used. Gui is enabled with `-gui` switch.
 
-`./run_vdev -gui -d device.json -p platform.json`
+`python run_vdev.py -gui -d device.json -p platform.json`
 
 ![Example GUI](gui.png)
