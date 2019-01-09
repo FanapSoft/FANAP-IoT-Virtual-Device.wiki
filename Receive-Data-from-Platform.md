@@ -12,5 +12,5 @@ In subscribe mode, VDev listens to messages from the platform.
 ...
 ```
 
-You can send data to the virtual device via [Fanap Enterprise IoT Core Platform] (http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) and the device twin will be updated as soon as the data is received by the virtual device.
+You can send data to the virtual device via [Fanap Enterprise IoT Core Platform](http://doc.thingscloud.ir/v1.0.0.0/API/Introduction/1481/IOTPlatform) and the device twin will be updated as soon as the data is received by the virtual device.
 ![Example GUI](http://s8.picofile.com/file/8348361542/ReceiveDataFromPlatform.PNG)
