@@ -16,4 +16,4 @@ For sending data to the platform, GUI mode can be used. Gui is enabled with `-gu
 
 `python run_vdev.py -gui -d device.json -p platform.json`
 
-![Example GUI](gui.png)
+![Example GUI](http://s8.picofile.com/file/8348361542/ReceiveDataFromPlatform.PNG)
